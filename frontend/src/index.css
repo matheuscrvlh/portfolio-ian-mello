@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@keyframes gradient {
+  0%   { background-position: 0%; }
+  100% { background-position: 200%; }
+}
+
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-navy-dark:   #050D1A;
+  --color-navy-base:   #091525;
+  --color-navy-medium: #102038;
+  --color-blue-accent: #1D4ED8;
+  --color-blue-mid:    #3B82F6;
+  --color-blue-light:  #93C5FD;
+}
+
+@layer utilities {
+  .text-gradient {
+    background-image: linear-gradient(to right, var(--color-blue-light), var(--color-blue-mid), var(--color-blue-light));
+    background-size: 200% 200%;
+    animation: gradient 5s ease-in-out infinite;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+  .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #102038;
+    border-radius: 999px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #3B82F6; }
+  .custom-scrollbar { scrollbar-width: thin; scrollbar-color: #102038 transparent; }
+
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+}
