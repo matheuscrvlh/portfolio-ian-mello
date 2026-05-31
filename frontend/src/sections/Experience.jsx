@@ -82,6 +82,21 @@ export default function Experience() {
                         </p>
                     </FadeIn>
 
+                    {/* Foto — mobile/tablet */}
+                    <FadeIn className='2xl:hidden w-[85vw] relative h-56 sm:h-64 rounded-3xl overflow-hidden mb-6 border border-blue-accent/15'>
+                        <img
+                            src={ianExperiencias}
+                            alt="Ian Mello em evento corporativo"
+                            className='w-full h-full object-cover object-top'
+                        />
+                        <div className='absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-navy-dark to-transparent'/>
+                        <div className='absolute inset-x-0 top-0 h-10 bg-linear-to-b from-navy-dark/50 to-transparent'/>
+                        <div className='absolute bottom-4 left-5 text-left'>
+                            <p className='text-[10px] font-bold tracking-widest text-blue-mid/70 mb-0.5'>EM CAMPO</p>
+                            <p className='text-sm font-semibold text-white leading-snug'>Relacionamento na prática</p>
+                        </div>
+                    </FadeIn>
+
                     {/* Cards */}
                     <FadeInStagger
                         stagger={0.12}
@@ -155,6 +170,6 @@ export default function Experience() {
 
                 </div>
             </div>
-        </section>
+         </section>
     )
 }

@@ -15,6 +15,18 @@ export default function AboutMe() {
             className='w-full flex flex-col relative items-center bg-navy-dark text-white pt-14 pb-12 xl:pt-20 xl:pb-20'
         >
             <div className='w-[85vw] xl:w-[50vw] xl:mr-[42%] text-center xl:text-left'>
+
+                {/* Foto — mobile/tablet (substitui o painel lateral do desktop) */}
+                <FadeIn className='xl:hidden w-full relative h-72 sm:h-80 rounded-3xl overflow-hidden mb-8 border border-blue-accent/15'>
+                    <img
+                        src={ianAbout}
+                        alt="Ian Mello"
+                        className='w-full h-full object-cover object-top'
+                    />
+                    <div className='absolute inset-x-0 bottom-0 h-2/3 bg-linear-to-t from-navy-dark to-transparent'/>
+                    <div className='absolute inset-x-0 top-0 h-10 bg-linear-to-b from-navy-dark/60 to-transparent'/>
+                </FadeIn>
+
                 <FadeIn>
                     <h2 className='font-bold text-3xl sm:text-4xl md:text-5xl'>
                         <span className='text-blue-light'>Sobre </span>

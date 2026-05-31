@@ -47,7 +47,7 @@ export default function Competencias() {
         <section className='
             flex flex-col items-center text-center text-white
             bg-gradient-to-l from-navy-base to-navy-dark
-            pt-16 pb-10 md:pb-16
+            py-14 md:py-16
         '>
             <FadeIn>
                 <p className='text-sm font-bold text-gradient tracking-widest mb-3'>COMPETÊNCIAS</p>
@@ -80,7 +80,7 @@ export default function Competencias() {
             </FadeIn>
 
             <FadeInStagger stagger={0.05} className='
-                grid grid-cols-2 gap-3 mb-10 w-[90vw] mx-auto
+                grid grid-cols-2 gap-3 w-[90vw] mx-auto
                 sm:grid-cols-3 md:grid-cols-6 md:w-auto md:gap-4
             '>
                 {comunicacao.map(item => (
