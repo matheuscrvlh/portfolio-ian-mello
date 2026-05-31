@@ -66,12 +66,14 @@ export default function AboutMe() {
             </div>
 
             {/* Foto lateral — desktop */}
-            <div className='hidden xl:block'>
+            <div className='hidden xl:block absolute right-0 top-0 h-full w-[40vw]'>
                 <img
                     src={ianAbout}
                     alt="Ian Mello"
-                    className='absolute right-0 top-0 h-full object-cover object-top w-[40vw]'
+                    className='absolute inset-0 h-full w-full object-cover object-top'
                 />
+                <div className='absolute left-0 top-0 h-full w-2/5 bg-linear-to-r from-navy-dark to-transparent'/>
+                <div className='absolute inset-x-0 bottom-0 h-1/5 bg-linear-to-t from-navy-dark to-transparent'/>
             </div>
         </section>
     )

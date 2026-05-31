@@ -149,7 +149,7 @@ export default function Main() {
                     src={ianHero}
                     alt="Ian Mello"
                     className='
-                        rounded-4xl object-cover object-top
+                        rounded-4xl object-cover object-center
                         max-h-[60vh] w-auto mx-auto
                         shadow-[0_0_60px_rgba(29,78,216,0.2)]
                         lg:max-h-[75vh] lg:max-w-[25vw]
